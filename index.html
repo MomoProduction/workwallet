@@ -4,57 +4,72 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WorkWallet</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header>
-💼 WorkWallet
-</header>
+<div class="app">
 
-<div class="container">
+    <aside class="sidebar">
+        <div class="logo">💼 WorkWallet</div>
 
-<h2>Welcome!</h2>
+        <nav>
+            <a href="#" class="active">⌂ Dashboard</a>
+            <a href="#">▣ Salary Planner</a>
+            <a href="#">◷ Shift Tracker</a>
+            <a href="#">◴ Overtime</a>
+            <a href="#">◫ Budget Planner</a>
+            <a href="#">◇ Savings Goals</a>
+            <a href="#">▤ Reports</a>
+            <a href="#">⚙ Settings</a>
+        </nav>
+    </aside>
 
-<p>Your smart finance app for shift workers, employees and freelancers.</p>
+    <main class="main-content">
 
+        <header class="topbar">
+            <div>
+                <h1>Good morning, Moheed 👋</h1>
+                <p>Wednesday, 16 July 2026</p>
+            </div>
 
+            <div class="top-actions">
+                <span>🔔</span>
+                <span>🌙</span>
+                <div class="profile">M</div>
+            </div>
+        </header>
 
-<<div class="card">
-    💷
-    <h3>Salary Planner</h3>
+        <section class="summary-grid">
 
-    <input type="number" id="hourlyRate" placeholder="Hourly rate">
-    <input type="number" id="hoursWorked" placeholder="Hours worked">
+            <div class="summary-card">
+                <p>Monthly Income</p>
+                <h2>£2,620.00</h2>
+                <small>▲ 12.5% vs last month</small>
+            </div>
 
-    <button id="calculatePay">Calculate pay</button>
+            <div class="summary-card">
+                <p>Total Expenses</p>
+                <h2>£1,845.00</h2>
+                <small>▼ 5.3% vs last month</small>
+            </div>
 
-<div id="salaryResult">
-    <p><strong>Gross Pay:</strong> £0.00</p>
-    <p><strong>Tax:</strong> £0.00</p>
-    <p><strong>National Insurance:</strong> £0.00</p>
-    <p><strong>Take Home Pay:</strong> £0.00</p>
-</div>
-</div>
+            <div class="summary-card">
+                <p>Remaining</p>
+                <h2>£775.00</h2>
+                <small>▲ 8.1% vs last month</small>
+            </div>
 
-<div class="card">
-📅
-<h3>Shift Tracker</h3>
-</div>
+            <div class="summary-card">
+                <p>Savings</p>
+                <h2>£540.00</h2>
+                <small>▲ 15.4% vs last month</small>
+            </div>
 
-<div class="card">
-⏰
-<h3>Overtime</h3>
-</div>
+        </section>
 
-<div class="card">
-💰
-<h3>Budget Planner</h3>
-</div>
-
-</div>
+    </main>
 
 </div>
 
