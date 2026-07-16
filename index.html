@@ -300,12 +300,42 @@
 <div class="panel">
     <h2>Add Shift</h2>
 
-    <p>This is where we'll add the shift form.</p>
+    
+     
+        <div class="form-grid">
 
-    <button class="primary-button">
-        Add Shift
-    </button>
-</div><div class="panel">
+<label>
+Date
+<input type="date" id="shiftDate">
+</label>
+
+<label>
+Start Time
+<input type="time" id="startTime">
+</label>
+
+<label>
+Finish Time
+<input type="time" id="finishTime">
+</label>
+
+<label>
+Break (minutes)
+<input type="number" id="breakMinutes" value="30">
+</label>
+
+<label>
+Hourly Rate (£)
+<input type="number" id="shiftRate" value="14.49" step="0.01">
+</label>
+
+<button class="primary-button" onclick="addShift()">
+    Add Shift
+</button>
+
+</div>
+</div>
+<div class="panel">
     <h2>This Week</h2>
 
     <p><strong>Total Hours:</strong> 0 hrs</p>
