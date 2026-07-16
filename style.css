@@ -229,4 +229,71 @@ body {
 
 .income strong:last-child{
     color:#38ef7d;
+}.page-section.hidden{
+    display:none;
+}
+
+.salary-layout{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+    margin-top:25px;
+}
+
+.form-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+    margin:25px 0;
+}
+
+.form-grid label{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    color:#ccc;
+    font-size:14px;
+}
+
+.form-grid input,
+.form-grid select{
+    background:#1b2038;
+    border:1px solid rgba(255,255,255,.08);
+    color:white;
+    padding:12px;
+    border-radius:10px;
+    font-size:15px;
+}
+
+.primary-button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    background:#38ef7d;
+    color:#111;
+    font-weight:bold;
+    font-size:16px;
+}
+
+.salary-result-row{
+    display:flex;
+    justify-content:space-between;
+    padding:16px 0;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.salary-result-row.gross strong{
+    color:#38ef7d;
+    font-size:22px;
+}
+
+.salary-result-row.net strong{
+    color:#6c63ff;
+    font-size:24px;
+}
+
+.salary-result-row.deduction strong{
+    color:#ff6b6b;
 }

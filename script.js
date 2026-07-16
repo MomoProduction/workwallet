@@ -1,21 +1,19 @@
-const button = document.getElementById("calculatePay");
+function showPage(pageId, clickedLink) {
+    document.querySelectorAll(".page-section").forEach((page) => {
+        page.classList.add("hidden");
+    });
 
-button.addEventListener("click", function () {
+    const selectedPage = document.getElementById(pageId);
 
-    const hourlyRate = parseFloat(document.getElementById("hourlyRate").value);
-    const hoursWorked = parseFloat(document.getElementById("hoursWorked").value);
+    if (selectedPage) {
+        selectedPage.classList.remove("hidden");
+    }
 
-    const gross = hourlyRate * hoursWorked;
+    document.querySelectorAll(".sidebar a").forEach((link) => {
+        link.classList.remove("active");
+    });
 
-    const tax = 0;
-    const ni = 0;
-
-    const takeHome = gross - tax - ni;
-
-    document.getElementById("salaryResult").innerHTML = `
-        <p><strong>Gross Pay:</strong> £${gross.toFixed(2)}</p>
-        <p><strong>Tax:</strong> £${tax.toFixed(2)}</p>
-        <p><strong>National Insurance:</strong> £${ni.toFixed(2)}</p>
-        <p><strong>Take Home Pay:</strong> £${takeHome.toFixed(2)}</p>
-    `;
-});
+    if (clickedLink) {
+        clickedLink.classList.add("active");
+    }
+}
