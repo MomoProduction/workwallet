@@ -5,50 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WorkWallet</title>
 
-    <style>
-        body{
-            margin:0;
-            font-family:Arial, Helvetica, sans-serif;
-            background:#0f172a;
-            color:white;
-        }
-
-        header{
-            background:#16a34a;
-            padding:20px;
-            text-align:center;
-            font-size:32px;
-            font-weight:bold;
-        }
-
-        .container{
-            max-width:1100px;
-            margin:auto;
-            padding:30px;
-        }
-
-        .cards{
-            display:grid;
-            grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-            gap:20px;
-        }
-
-        .card{
-            background:#1e293b;
-            padding:25px;
-            border-radius:15px;
-            text-align:center;
-            transition:.3s;
-        }
-
-        .card:hover{
-            transform:translateY(-5px);
-        }
-
-        h2{
-            margin-top:0;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -65,9 +22,16 @@
 
 <div class="cards">
 
-<div class="card">
-💷
-<h3>Salary Planner</h3>
+<<div class="card">
+    💷
+    <h3>Salary Planner</h3>
+
+    <input type="number" id="hourlyRate" placeholder="Hourly rate">
+    <input type="number" id="hoursWorked" placeholder="Hours worked">
+
+    <button id="calculatePay">Calculate pay</button>
+
+    <p id="salaryResult">Estimated gross pay: £0.00</p>
 </div>
 
 <div class="card">
@@ -89,5 +53,6 @@
 
 </div>
 
+<<script src="script.js"></script>
 </body>
 </html>
